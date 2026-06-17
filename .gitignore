@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user/
+renv/
+packrat/
+
+# R Markdown outputs and caches
+*_cache/
+*_files/
+*.utf8.md
+*.knit.md
+
+# Notebook and data outputs
+.ipynb_checkpoints/
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

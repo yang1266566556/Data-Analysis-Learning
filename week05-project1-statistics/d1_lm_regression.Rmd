@@ -1,0 +1,9 @@
+---
+title: "D1 Linear Regression"
+output: html_document
+---
+
+```{r}
+model <- lm(mpg ~ wt + hp, data = mtcars)
+summary(model)
+```

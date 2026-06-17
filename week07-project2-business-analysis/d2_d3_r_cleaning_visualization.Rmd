@@ -1,0 +1,12 @@
+---
+title: "Project 2 Data Exploration"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+# Data Cleaning
+
+# Visual Exploration

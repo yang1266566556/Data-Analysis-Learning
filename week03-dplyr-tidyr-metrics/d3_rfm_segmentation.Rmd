@@ -1,0 +1,30 @@
+---
+title: "D3 RFM Segmentation"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+library(lubridate)
+```
+
+```{r}
+orders <- tibble(
+  user_id = c(1, 1, 2, 3),
+  order_date = as.Date(c("2026-07-01", "2026-07-08", "2026-07-04", "2026-07-02")),
+  revenue = c(100, 200, 80, 50)
+)
+
+snapshot_date <- as.Date("2026-07-15")
+
+rfm <- orders %>%
+  group_by(user_id) %>%
+  summarise(
+    recency = as.integer(snapshot_date - max(order_date)),
+    frequency = n(),
+    monetary = sum(revenue),
+    .groups = "drop"
+  )
+
+rfm
+```

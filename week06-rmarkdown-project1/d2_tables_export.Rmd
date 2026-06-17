@@ -1,0 +1,10 @@
+---
+title: "D2 Tables and Export"
+output: html_document
+---
+
+```{r}
+if (requireNamespace("knitr", quietly = TRUE)) {
+  knitr::kable(head(mtcars), caption = "Example Table")
+}
+```

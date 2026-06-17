@@ -1,0 +1,17 @@
+---
+title: "D6 Integrated R Review"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+```{r}
+mtcars %>%
+  mutate(efficient = mpg > median(mpg)) %>%
+  group_by(cyl, efficient) %>%
+  summarise(avg_hp = mean(hp), .groups = "drop") %>%
+  ggplot(aes(factor(cyl), avg_hp, fill = efficient)) +
+  geom_col(position = "dodge")
+```

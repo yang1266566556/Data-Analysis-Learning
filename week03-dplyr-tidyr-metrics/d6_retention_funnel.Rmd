@@ -1,0 +1,18 @@
+---
+title: "D6 Retention and Funnel"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+```{r}
+retention <- expand_grid(cohort = paste0("W", 1:4), week = 0:3) %>%
+  mutate(retention_rate = pmax(0.1, 0.8 - 0.12 * week - runif(n(), 0, 0.1)))
+
+ggplot(retention, aes(week, cohort, fill = retention_rate)) +
+  geom_tile(color = "white") +
+  scale_fill_gradient(low = "#fef3c7", high = "#dc2626") +
+  labs(title = "Retention Heatmap")
+```

@@ -1,0 +1,15 @@
+---
+title: "D1 Hypothesis Tests"
+output: html_document
+---
+
+```{r}
+set.seed(42)
+control <- rnorm(100, mean = 10, sd = 2)
+treatment <- rnorm(100, mean = 10.5, sd = 2)
+
+t.test(control, treatment)
+
+observed <- matrix(c(120, 880, 145, 855), nrow = 2, byrow = TRUE)
+chisq.test(observed)
+```

@@ -1,0 +1,22 @@
+---
+title: "D1 dplyr Basics"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+```{r}
+sales <- tibble(
+  order_id = 1:5,
+  category = c("A", "B", "A", "C", "B"),
+  revenue = c(120, 90, 150, 60, 200)
+)
+
+sales %>%
+  filter(revenue >= 100) %>%
+  mutate(high_value = revenue >= 150) %>%
+  group_by(category) %>%
+  summarise(total_revenue = sum(revenue), .groups = "drop")
+```

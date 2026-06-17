@@ -1,0 +1,16 @@
+---
+title: "D4 ggplot2 Facets and Themes"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+```{r}
+ggplot(mpg, aes(displ, hwy)) +
+  geom_point(color = "#059669", alpha = 0.7) +
+  facet_wrap(~ class) +
+  theme_minimal() +
+  labs(title = "Highway MPG by Vehicle Class")
+```

@@ -1,0 +1,16 @@
+---
+title: "D5 Project 1 Key Charts"
+output: html_document
+---
+
+```{r setup, message=FALSE}
+library(tidyverse)
+```
+
+## Chart Checklist
+
+- [ ] Funnel chart
+- [ ] Retention heatmap
+- [ ] Revenue trend
+- [ ] RFM segment bar chart
+- [ ] Category performance chart

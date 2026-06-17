@@ -1,0 +1,18 @@
+---
+title: "Project 1 Full Report"
+output:
+  html_document:
+    toc: true
+---
+
+# Business Question
+
+# Data Cleaning
+
+# EDA
+
+# Funnel and Retention
+
+# RFM Segmentation
+
+# Conclusion
