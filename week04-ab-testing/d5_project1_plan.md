@@ -11,5 +11,5 @@
 ## Deliverables
 
 - Python cleaning workflow.
-- R/ggplot2 visualizations.
-- R Markdown final report.
+- Python visualizations with matplotlib/seaborn.
+- Markdown report with the SQL query, Python script and evidence table.

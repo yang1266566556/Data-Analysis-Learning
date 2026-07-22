@@ -1,9 +1,0 @@
----
-title: "D2 Logistic Regression"
-output: html_document
----
-
-```{r}
-model <- glm(am ~ wt + hp, data = mtcars, family = binomial())
-summary(model)
-```

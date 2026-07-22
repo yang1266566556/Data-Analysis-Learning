@@ -4,9 +4,9 @@
 
 ## Skills
 
-| Python | R | SQL |
-|--------|---|-----|
-| pandas, cleaning, modeling | dplyr, ggplot2, R Markdown, statistics | window functions, funnel, retention |
+| Python | SQL | Business analysis |
+|--------|-----|------------------|
+| pandas, matplotlib, seaborn, statistics, modeling | window functions, funnel, retention, query validation | metrics, experiment design, root-cause analysis |
 
 ## Projects
 

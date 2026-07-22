@@ -6,20 +6,6 @@ venv/
 env/
 .env
 
-# R
-.Rhistory
-.RData
-.Ruserdata
-*.Rproj.user/
-renv/
-packrat/
-
-# R Markdown outputs and caches
-*_cache/
-*_files/
-*.utf8.md
-*.knit.md
-
 # Notebook and data outputs
 .ipynb_checkpoints/
 data/raw/
@@ -29,6 +15,13 @@ data/processed/
 *.xlsx
 *.xls
 *.parquet
+outputs/
+exports/
+*.log
+
+# Allow small, reviewed, and anonymized project evidence tables.
+!projects/**/evidence/
+!projects/**/evidence/*.csv
 
 # OS and IDE
 .DS_Store
