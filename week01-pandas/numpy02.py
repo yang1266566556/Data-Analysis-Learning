@@ -26,6 +26,6 @@ print(np.std(f))#标准差
 print(np.median(f))#中位数
 print(np.min(f))
 print(np.max(f))
-print(np.sum(f,axis=1))
+print(np.sum(f,axis=1))#0列1行
 print(np.mean(f,axis=0))
 print(np.std(f,axis=0))
