@@ -19,4 +19,5 @@ ax.plot_surface(X, Y, Z,rstride=1,cstride=1,
 
 
 ax.contourf(X, Y, Z,zdir='z',offset=-2,cmap=plt.get_cmap('rainbow'))
+ax.set_zlim(-2,2)
 plt.show()
