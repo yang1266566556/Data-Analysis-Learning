@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 640 216" role="img" aria-labelledby="t d"><title id="t">Data Analysis Learning · 分析练习册</title><desc id="d">九周数据分析学习计划，以输入、处理、交付为线索。右侧为工作簿装订及进度刻度示意，不是学习完成率。</desc>
+<rect x="0" y="0" width="640" height="216" fill="#fbf4df" />
+<rect x="0" y="0" width="10" height="216" fill="#163f30" />
+<g font-family="system-ui, 'Noto Sans CJK SC','Microsoft YaHei','Arial',sans-serif"><text x="32" y="35" font-size="19" font-weight="750" fill="#26523d" letter-spacing="1">FIELD WORKBOOK  /  01—09</text>
+<text x="30" y="100" font-size="48" font-weight="840" fill="#163f30" >数据分析练习册</text>
+<text x="32" y="145" font-size="26" font-weight="600" fill="#163f30" >从一张表，到一份能复核的结论</text>
+<text x="32" y="187" font-size="18" font-weight="750" fill="#26523d" >PYTHON   /   SQL   /   ANALYSIS</text>
+<rect x="466" y="0" width="174" height="216" fill="#163f30" />
+<g stroke="#bee180" fill="none" stroke-width="2.5"><path d="M491 50h110v121H491z"/><path d="M506 50v121"/></g><rect x="482" y="69" width="15" height="4" fill="#fbf4df" rx="2"/>
+<rect x="482" y="93" width="15" height="4" fill="#fbf4df" rx="2"/>
+<rect x="482" y="117" width="15" height="4" fill="#fbf4df" rx="2"/>
+<rect x="482" y="141" width="15" height="4" fill="#fbf4df" rx="2"/>
+<rect x="519" y="70" width="15" height="17" fill="#bee180" rx="1"/>
+<rect x="542" y="70" width="15" height="17" fill="#bee180" rx="1"/>
+<rect x="565" y="70" width="15" height="17" fill="#bee180" rx="1"/>
+<rect x="519" y="99" width="15" height="17" fill="#f4be67" rx="1"/>
+<rect x="542" y="99" width="15" height="17" fill="#f4be67" rx="1"/>
+<rect x="565" y="99" width="15" height="17" fill="#f4be67" rx="1"/>
+<rect x="519" y="128" width="15" height="17" fill="#eadcc1" rx="1"/>
+<rect x="542" y="128" width="15" height="17" fill="#eadcc1" rx="1"/>
+<rect x="565" y="128" width="15" height="17" fill="#eadcc1" rx="1"/>
+</g></svg>

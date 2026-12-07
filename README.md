@@ -1,39 +1,38 @@
 # Data Analysis Learning
 
-**一条以交付为目标的九周数据分析学习路线。** 从 Python 清洗与 SQL 取数出发，衔接业务指标、A/B 测试和报告写作。每周目录分解到天，把查询、图表和判断依据留下来，而不是只保存在临时标签页里。
+![Data Analysis Learning：分析练习册，从查询到可复核的结论。](docs/media/workbook-cover.svg)
 
-[九周计划](LEARNING_PLAN.md) · [DataGrip 工作流](docs/DATAGRIP_WORKFLOW.md) · [项目索引](projects/README.md) · [学习日志](shared/learning_log.md)
+拿到一张表，先问什么？这是一套按九周组织的分析练习：前几周用小样例把分组、连接、指标和检验做对，随后用 SQL、图表和报告模板回答业务问题。适合会一点 Python、想练习**从取数到解释结果**的读者。
 
-![九周路线：01–03 数据基础，04–07 分析与项目交付，08–09 面试准备与复盘。](docs/media/learning-roadmap.svg)
+[从一次连接开始](#先做一次连接实验) · [按周找练习](#九周工作台) · [项目交付](#把练习变成报告) · [完整学习计划](LEARNING_PLAN.md)
 
-## 九周路线
+## 先做一次连接实验
 
-| 周次 | 内容 | 主要练习 |
-| :--- | :--- | :--- |
-| 01 | [pandas 与数据质量](week01-pandas/README.md) | 聚合、连接、重塑、清洗 |
-| 02 | [SQL 与 DataGrip](week02-sql-datagrip/README.md) | 窗口函数、时间序列与结果核对 |
-| 03 | [可视化与指标](week03-python-visualization-metrics/README.md) | 图表选型、漏斗、留存、DAU 拆解 |
-| 04 | [A/B 测试](week04-ab-testing/README.md) | 样本量、检验选择、结论撰写 |
-| 05 | [项目 1：统计分析](week05-project1-statistics/README.md) | 特征工程、回归、模型评估 |
-| 06 | [项目 1：报告交付](week06-project1-report/README.md) | 关键图表、报告结构、复现检查 |
-| 07 | [项目 2：业务归因](week07-project2-business-analysis/README.md) | SQL 取数、指标异常归因、业务建议 |
-| 08 | [简历与面试](week08-resume-interview/README.md) | SQL、统计、A/B 和业务面试 |
-| 09 | [投递与复盘](week09-application-review/README.md) | 投递记录、面试复盘、后续计划 |
+三笔订单涉及用户 101、102、103；用户资料表只有 101、102、104。要保留没有资料的那笔订单，应该选哪一种连接？
 
-## 项目练习
+在已安装 Python 的环境中，从仓库根目录运行。这个练习只用内置样例和 pandas，不需要数据库或下载数据集。
 
-| 项目 | 要回答的问题 | 文档入口 |
-| :--- | :--- | :--- |
-| **电商用户行为分析** | 如何从用户行为数据出发定义指标、检验假设并形成报告？ | [项目计划](week04-ab-testing/d5_project1_plan.md) · [报告练习](week06-project1-report/d3_project1_full_report.md) |
-| **业务指标归因分析** | 当指标下降时，如何用 SQL 和 Python 找到主要贡献因素？ | [项目计划](week07-project2-business-analysis/d1_project2_plan.md) · [分析查询](week07-project2-business-analysis/d2_project2_queries.sql) · [报告练习](week07-project2-business-analysis/d5_project2_report.md) |
+```bash
+python -m pip install pandas
+python week01-pandas/d4_joins.py
+```
 
-这是学习仓库。表中的项目练习与报告入口不代表已有可对外发布的独立项目成品，完工材料统一从[项目索引](projects/README.md)查找。
+![三种连接按用户逐项核对：inner 留下 101、102；left 新增 103；outer 再保留 104。](docs/media/join-worksheet.svg)
 
-## 开始一周练习
+**答案是左连接。** `inner` 的 2 行只保留两表都有的用户；`left` 有 3 行，103 的城市为空；`outer` 有 4 行，104 没有对应订单。这里两个表的用户键各自唯一，所以一行可以对应一个用户；实际项目还要先查重复键。对照[原练习](week01-pandas/d4_joins.py)和[此图的生成脚本](docs/visual-sources/build_join_example.py)可以复核每个格子。
 
-1. 打开对应周的 README，先看本周验收要求，再选择当天的练习。
-2. Python 文件在本地环境运行；SQL 在 DataGrip 配置好对应数据库后执行。各练习依赖和输入可能不同，先检查脚本的导入项与数据路径。
-3. 按 [SQL 记录模板](shared/sql_query_template.sql) 保留查询目的、表和字段、执行日期、结果与下一步。每周末在[学习日志](shared/learning_log.md)记录实际产出。
-4. 提交可复现的代码、SQL、说明和关键结果。个人数据、数据库凭据和临时导出不提交。
+## 九周工作台
 
-已有 pandas 基础？可以直接进入 [第 02 周 SQL](week02-sql-datagrip/README.md)；想把练习整理成可交付成果，可从[复现检查清单](week06-project1-report/d4_reproducibility_checklist.md)切入。
+![九周路线分三段：第 1–3 周学习数据基础；第 4–7 周完成统计判断与项目练习；第 8–9 周练习讲解与复盘。](docs/media/learning-roadmap.svg)
+
+- **01–03｜取数与解释。** [01 分组与连接](week01-pandas/README.md) → [02 SQL 窗口与 DataGrip](week02-sql-datagrip/README.md) → [03 可视化与指标](week03-python-visualization-metrics/README.md)。用[漏斗与分群留存函数](week03-python-visualization-metrics/d5_funnel_retention.py)区分“相邻环节转化率”和“相对起点转化率”。
+- **04–07｜把分析交给读者。** [04 A/B 检验](week04-ab-testing/README.md) → [05 统计分析](week05-project1-statistics/README.md) → [06 撰写报告](week06-project1-report/README.md) → [07 指标归因](week07-project2-business-analysis/README.md)。先说清要检验的问题，再决定哪些表和图有用。
+- **08–09｜讲清与复盘。** [08 简历与面试](week08-resume-interview/README.md) → [09 投递复盘](week09-application-review/README.md)。把一项分析写成能复述的问题、证据及局限，按[学习日志](shared/learning_log.md)记录自己的进度。
+
+## 把练习变成报告
+
+**电商用户行为分析：** 从[研究计划](week04-ab-testing/d5_project1_plan.md)进入，用[报告提纲](week06-project1-report/d3_project1_full_report.md)组织问题、质量检查、发现和建议，最后按[复现清单](week06-project1-report/d4_reproducibility_checklist.md)检查别人能否重做。
+
+**业务指标归因：** 从[项目问题](week07-project2-business-analysis/d1_project2_plan.md)进入，[分渠道取数模板](week07-project2-business-analysis/d2_project2_queries.sql)按日汇总活跃用户和收入、按收入排名；[报告模板](week07-project2-business-analysis/d5_project2_report.md)把 SQL 证据与归因限制分开。查询中的 `your_schema.events` 是占位符；先映射自己的数据表，并根据数据库方言调整日期区间。
+
+周目录保存练习与模板；[项目索引](projects/README.md)预留作品入口，并非两份已交付的真实业务报告。[共享目录](shared/)集中保存数据字典、数据来源记录和查询日志；按[DataGrip 工作流](docs/DATAGRIP_WORKFLOW.md)配置自己的连接，不提交数据库密码或私有数据。当前仓库没有独立的许可证文件。

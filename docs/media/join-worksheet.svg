@@ -1,0 +1,34 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="600" height="307" viewBox="0 0 600 307" role="img">
+  <title id="title">连接实验：哪些用户被保留？</title>
+  <desc id="desc">圆点表示保留，短横表示排除。输入来自 week01-pandas/d4_joins.py。</desc>
+  <rect width="600" height="307" fill="#fbf4df" />
+  <text x="22" y="38" font-size="28" fill="#163f30" font-weight="800" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">同一对表，三种连接</text>
+  <text x="22" y="67" font-size="20" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">列是 user_id；圆点保留，短横排除。</text>
+  <text x="23" y="109" font-size="20" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">连接</text>
+  <text x="158" y="109" font-size="23" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">101</text>
+  <text x="244" y="109" font-size="23" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">102</text>
+  <text x="330" y="109" font-size="23" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">103</text>
+  <text x="416" y="109" font-size="23" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">104</text>
+  <text x="578" y="109" font-size="20" fill="#163f30" font-weight="600" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="end">行数</text>
+  <rect x="20" y="119" width="560" height="51" fill="#ede7d1" />
+  <text x="32" y="153" font-size="24" fill="#163f30" font-weight="720" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">inner</text>
+  <circle cx="158" cy="145" r="8" fill="#20583d" />
+  <circle cx="244" cy="145" r="8" fill="#20583d" />
+  <line x1="323" x2="337" y1="145" y2="145" stroke="#796b53" stroke-width="3" />
+  <line x1="409" x2="423" y1="145" y2="145" stroke="#796b53" stroke-width="3" />
+  <text x="565" y="153" font-size="25" fill="#163f30" font-weight="800" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="end">2</text>
+  <rect x="20" y="176" width="560" height="51" fill="#dfebc4" />
+  <text x="32" y="210" font-size="24" fill="#163f30" font-weight="720" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">left</text>
+  <circle cx="158" cy="202" r="8" fill="#20583d" />
+  <circle cx="244" cy="202" r="8" fill="#20583d" />
+  <circle cx="330" cy="202" r="8" fill="#20583d" />
+  <line x1="409" x2="423" y1="202" y2="202" stroke="#796b53" stroke-width="3" />
+  <text x="565" y="210" font-size="25" fill="#163f30" font-weight="800" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="end">3</text>
+  <rect x="20" y="233" width="560" height="51" fill="#ede7d1" />
+  <text x="32" y="267" font-size="24" fill="#163f30" font-weight="720" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="start">outer</text>
+  <circle cx="158" cy="259" r="8" fill="#20583d" />
+  <circle cx="244" cy="259" r="8" fill="#20583d" />
+  <circle cx="330" cy="259" r="8" fill="#20583d" />
+  <circle cx="416" cy="259" r="8" fill="#20583d" />
+  <text x="565" y="267" font-size="25" fill="#163f30" font-weight="800" font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="end">4</text>
+</svg>

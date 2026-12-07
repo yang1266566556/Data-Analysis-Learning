@@ -1,17 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-<title id="t">Data Analysis Learning: nine-week roadmap</title><desc id="d">Three phases: build data fundamentals, complete two analysis projects, then prepare for interviews and review.</desc>
-<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0l8 4.5L0 9z" fill="#365d60"/></marker></defs>
-<rect width="1200" height="400" rx="26" fill="#f6f8ed"/><path d="M26 1h1148a25 25 0 0 1 25 25v136H1V26A25 25 0 0 1 26 1z" fill="#103f3f"/>
-<g font-family="Inter,Segoe UI,Arial,sans-serif">
-<text x="63" y="53" fill="#a9e4cc" font-size="17" font-weight="700" letter-spacing="3">PRACTICAL ROADMAP / 9 WEEKS</text>
-<text x="60" y="120" fill="#fff" font-size="50" font-weight="700">Data Analysis Learning</text>
-<g fill="none" stroke="#79c2ad" opacity=".75" stroke-width="2"><path d="M865 94h80l37-42h63l48 58h50"/><circle cx="865" cy="94" r="5" fill="#79c2ad"/><circle cx="1143" cy="110" r="5" fill="#79c2ad"/></g>
-<path d="M386 270h42m348 0h42" stroke="#365d60" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="49" y="190" width="335" height="160" rx="15" fill="#d8ede2"/>
-<rect x="436" y="190" width="337" height="160" rx="15" fill="#f5e3b7"/>
-<rect x="825" y="190" width="328" height="160" rx="15" fill="#e7dff3"/>
-<g fill="#183838"><text x="73" y="228" font-size="16" font-weight="700" letter-spacing="2">WEEKS 01–03</text><text x="73" y="274" font-size="29" font-weight="700">Data foundations</text><text x="73" y="310" font-size="20">pandas · SQL · Metrics</text></g>
-<g fill="#533c18"><text x="460" y="228" font-size="16" font-weight="700" letter-spacing="2">WEEKS 04–07</text><text x="460" y="274" font-size="29" font-weight="700">Applied analysis</text><text x="460" y="310" font-size="20">A/B testing · Two projects</text></g>
-<g fill="#3c2856"><text x="849" y="228" font-size="16" font-weight="700" letter-spacing="2">WEEKS 08–09</text><text x="849" y="274" font-size="29" font-weight="700">Career practice</text><text x="849" y="310" font-size="20">Interview · Apply · Review</text></g>
-<text x="49" y="380" fill="#365d60" font-size="14" letter-spacing="1">PYTHON  /  SQL  /  BUSINESS ANALYTICS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="325" viewBox="0 0 600 325" role="img" aria-labelledby="t d"><title id="t">九周工作台 · 学习路线</title><desc id="d">第 01–03 周从 Python 和 SQL 到指标；第 04–07 周从 A/B 判断到两份报告练习；第 08–09 周用面试和投递复盘表达证据。不是计划完成率。</desc>
+<rect x="0" y="0" width="600" height="325" fill="#fbf4df" />
+<g font-family="system-ui, 'Noto Sans CJK SC','Microsoft YaHei','Arial',sans-serif"><text x="22" y="39" font-size="25" font-weight="800" fill="#163f30" >九周工作台</text>
+<text x="580" y="37" font-size="18" font-weight="650" fill="#26523d" text-anchor="end">学习计划 · 非完成进度</text>
+<path d="M20 54L580 54" stroke="#163f30" stroke-width="2" fill="none"/>
+<rect x="22" y="67" width="95" height="56" fill="#bee180" />
+<text x="69.5" y="104" font-size="25" font-weight="780" fill="#163f30" text-anchor="middle">01–03</text>
+<text x="135" y="97" font-size="28" font-weight="790" fill="#163f30" >打好基础</text>
+<text x="135" y="123" font-size="21" font-weight="560" fill="#26523d" >Python / SQL → 指标口径</text>
+<path d="M22 137L579 137" stroke="#c9bfa3" stroke-width="1" fill="none"/>
+<rect x="22" y="150" width="95" height="56" fill="#f4be67" />
+<text x="69.5" y="187" font-size="25" font-weight="780" fill="#163f30" text-anchor="middle">04–07</text>
+<text x="135" y="180" font-size="28" font-weight="790" fill="#163f30" >练习交付</text>
+<text x="135" y="206" font-size="21" font-weight="560" fill="#26523d" >A/B 检验 → 两项报告练习</text>
+<path d="M22 220L579 220" stroke="#c9bfa3" stroke-width="1" fill="none"/>
+<rect x="22" y="233" width="95" height="56" fill="#ddc8ad" />
+<text x="69.5" y="270" font-size="25" font-weight="780" fill="#163f30" text-anchor="middle">08–09</text>
+<text x="135" y="263" font-size="28" font-weight="790" fill="#163f30" >整理表达</text>
+<text x="135" y="289" font-size="21" font-weight="560" fill="#26523d" >项目讲解 → 面试与投递复盘</text>
+<path d="M22 303L579 303" stroke="#c9bfa3" stroke-width="1" fill="none"/>
 </g></svg>
