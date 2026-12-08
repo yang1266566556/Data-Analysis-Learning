@@ -17,7 +17,12 @@ python -m pip install pandas
 python week01-pandas/d4_joins.py
 ```
 
-![三种连接按用户逐项核对：inner 留下 101、102；left 新增 103；outer 再保留 104。](docs/media/join-worksheet.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/join-worksheet.svg">
+  <img src="docs/media/join-comparison.gif" alt="三步连接对比：内连接保留两行，左连接保留三行，全外连接保留四行。" width="720">
+</picture>
+
+[查看静态对照表](docs/media/join-worksheet.svg) · [动图生成脚本](docs/visual-sources/build_join_replay.py)
 
 **答案是左连接。** `inner` 的 2 行只保留两表都有的用户；`left` 有 3 行，103 的城市为空；`outer` 有 4 行，104 没有对应订单。这里两个表的用户键各自唯一，所以一行可以对应一个用户；实际项目还要先查重复键。对照[原练习](week01-pandas/d4_joins.py)和[此图的生成脚本](docs/visual-sources/build_join_example.py)可以复核每个格子。
 
